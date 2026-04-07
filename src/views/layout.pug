@@ -1,0 +1,18 @@
+doctype html
+html(lang="uk")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title= title
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        header.header
+            h1 Express MVC Server
+            nav.nav
+                a(href="/") Головна
+                a(href="/users") Користувачі
+                a(href="/articles") Статті
+        main.container
+            block content
+        footer.footer
+            p &copy; 2026 Express MVC Server. Створено з PUG та EJS

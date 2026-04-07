@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= title %>
+    </title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Express MVC Server</h1>
+        <nav class="nav">
+            <a href="/">Головна</a>
+            <a href="/users">Користувачі</a>
+            <a href="/articles">Статті</a>
+        </nav>
+    </header>
+    <main class="container">
+        <h2>Список статей</h2>
+        <div class="info-box">
+            <p>Це сторінка зі списком всіх статей</p>
+            <p>Шаблонізатор: <strong>EJS</strong></p>
+        </div>
+        <div class="articles-list">
+            <div class="article-card">
+                <h3>Стаття #1</h3>
+                <p class="article-title">Як працює Express</p>
+                <a class="btn" href="/articles/1">Детальніше →</a>
+            </div>
+            <div class="article-card">
+                <h3>Стаття #2</h3>
+                <p class="article-title">Вступ до Node.js</p>
+                <a class="btn" href="/articles/2">Детальніше →</a>
+            </div>
+            <div class="article-card">
+                <h3>Стаття #3</h3>
+                <p class="article-title">Шаблонізатори в Express</p>
+                <a class="btn" href="/articles/3">Детальніше →</a>
+            </div>
+            <div class="article-card">
+                <h3>Стаття #4</h3>
+                <p class="article-title">MVC патерн</p>
+                <a class="btn" href="/articles/4">Детальніше →</a>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2026 Express MVC Server. Створено з PUG та EJS</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+extends layout
+
+block content
+    .content
+        .breadcrumb
+            a(href="/") Головна
+            span  / 
+            a(href="/users") Користувачі
+            span  / Користувач ##{userId}
+        
+        h2 Деталі користувача
+        
+        .info-box
+            p Шаблонізатор: 
+                strong PUG
+        
+        .user-detail
+            .detail-card
+                h3 Інформація про користувача ##{userId}
+                .detail-row
+                    strong ID:
+                    span= userId
+                .detail-row
+                    strong Ім'я:
+                    span #{userNames[userId] || 'Користувач ' + userId}
+                .detail-row
+                    strong Email:
+                    span #{userEmails[userId] || 'user' + userId + '@example.com'}
+                .detail-row
+                    strong Статус:
+                    span.status-active Активний
+                .detail-row
+                    strong Дата реєстрації:
+                    span #{new Date().toLocaleDateString('uk-UA')}
+                
+                .actions
+                    a.btn.btn-edit(href=`/users/${userId}/edit`) ✏️ Редагувати
+                    a.btn.btn-delete(href=`/users/${userId}/delete`) 🗑️ Видалити
+                    a.btn.btn-back(href="/users") ← Назад до списку

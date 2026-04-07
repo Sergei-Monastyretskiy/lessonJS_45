@@ -1,0 +1,135 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    color: #222;
+}
+
+.header {
+    background: #2d3e50;
+    color: #fff;
+    padding: 1rem 0.5rem;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0 0 0.5rem 0;
+}
+
+.nav {
+    margin-bottom: 0.5rem;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav a:hover {
+    color: #ffd700;
+}
+
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+    padding: 2rem;
+}
+
+.content {
+    margin-bottom: 2rem;
+}
+
+.info-box {
+    background: #e3f2fd;
+    border-left: 4px solid #1976d2;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-radius: 4px;
+}
+
+.users-list,
+.articles-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.user-card,
+.article-card {
+    background: #f1f8e9;
+    border: 1px solid #c5e1a5;
+    border-radius: 6px;
+    padding: 1rem 1.5rem;
+    min-width: 220px;
+    flex: 1 1 220px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.user-card h3,
+.article-card h3 {
+    margin-top: 0;
+}
+
+.user-name,
+.article-title {
+    font-weight: bold;
+    color: #1976d2;
+}
+
+.btn {
+    display: inline-block;
+    background: #1976d2;
+    color: #fff;
+    padding: 0.4rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-top: 0.5rem;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background: #0d47a1;
+}
+
+.footer {
+    background: #2d3e50;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+    border-radius: 0 0 8px 8px;
+}
+
+.breadcrumb {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    color: #888;
+}
+
+.detail-card {
+    background: #fffde7;
+    border: 1px solid #ffe082;
+    border-radius: 6px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.detail-row {
+    margin-bottom: 0.7rem;
+}
+
+.status-active {
+    color: #388e3c;
+    font-weight: bold;
+}
+
+.actions .btn {
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Деталі статті <%= articleId %>
+    </title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Express MVC Server</h1>
+        <nav class="nav">
+            <a href="/">Головна</a>
+            <a href="/users">Користувачі</a>
+            <a href="/articles">Статті</a>
+        </nav>
+    </header>
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="/">Головна</a> /
+            <a href="/articles">Статті</a> /
+            Стаття #<%= articleId %>
+        </div>
+        <h2>Деталі статті</h2>
+        <div class="info-box">
+            <p>Шаблонізатор: <strong>EJS</strong></p>
+        </div>
+        <div class="article-detail">
+            <div class="detail-card">
+                <h3>Інформація про статтю #<%= articleId %>
+                </h3>
+                <div class="detail-row">
+                    <strong>ID:</strong>
+                    <span>
+                        <%= articleId %>
+                    </span>
+                </div>
+                <div class="detail-row">
+                    <strong>Назва:</strong>
+                    <span>
+                        <%= articleTitles[articleId] || ('Стаття ' + articleId) %></span>
+                </div>
+                <div class="detail-row">
+                    <strong>Автор:</strong>
+                    <span><%= articleAuthors[articleId] || ' Автор ' + articleId %></span>
+                </div>
+                <div class="detail-row">
+                    <strong>Дата публікації:</strong>
+                    <span><%= pubDate %></span>
+                </div>
+                <div class="actions">
+                    <a class="btn btn-edit" href="/articles/<%= articleId %>/edit">✏️ Редагувати</a>
+                    <a class="btn btn-delete" href="/articles/<%= articleId %>/delete">🗑️ Видалити</a>
+                    <a class="btn btn-back" href="/articles">← Назад до списку</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2026 Express MVC Server. Створено з PUG та EJS</p>
+    </footer>
+</body>
+
+</html>
